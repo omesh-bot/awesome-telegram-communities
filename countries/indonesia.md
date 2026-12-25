@@ -1,0 +1,20 @@
+# Best Indonesia Telegram Groups, Channels & Bots
+
+Browse Indonesian Telegram groups, channels, and bots across gaming, crypto, campus communities, and entertainment. Languages: Indonesian and English.
+
+> **Last updated:** 2026-12-25 · [**Browse all Indonesia listings on Telegram Index →**](https://telegramindex.org/country/indonesia)
+
+| Community | Type | Members | Verified | Citations | Description | Links |
+| :--- | :---: | :---: | :---: | :---: | :--- | :---: |
+| [**Nay Toe Movie Channel**](https://telegramindex.org/view/naytoe_moviechannel) (`@naytoe_moviechannel`) | Channel | 416.6K | — | 11 | (Official Channel) Owner Account@MAY_THU_KYAW1 | [Stats](https://telegramindex.org/view/naytoe_moviechannel) · [Telegram](https://t.me/naytoe_moviechannel) |
+| [**Tokocrypto Official Group**](https://telegramindex.org/view/tokocryptoofficial) (`@tokocryptoofficial`) | Group | 71.4K | ✓ | 1 | Platform Jual Beli Aset Kripto No. 1 di Indonesia Pertama terdaftar dibawah Kementerian Perdagangan dan Bursa… | [Stats](https://telegramindex.org/view/tokocryptoofficial) · [Telegram](https://t.me/tokocryptoofficial) |
+| [**Template Canva Gratis**](https://telegramindex.org/view/designtekek) (`@designtekek`) | Channel | 355K | — | 3 | ɞɞ .. template canva gratis @designtekek ɞɞ .. jasa edit @pptekek ɞɞ .. lynk ɞɞ .. website ɞɞ .. bisnis… | [Stats](https://telegramindex.org/view/designtekek) · [Telegram](https://t.me/designtekek) |
+| [**Racun Shopee Receh ✨**](https://telegramindex.org/view/racun_shopee_receh) (`@racun_shopee_receh`) | Channel | 336K | — | — | Info Barang Diskon Voucher Shopee Serba Seribu Barang Gratis Flash Sale Hidden Gems RACUN SHOPEE CHANNEL INI… | [Stats](https://telegramindex.org/view/racun_shopee_receh) · [Telegram](https://t.me/racun_shopee_receh) |
+| [**BIOSKOP FILM HOROR TERBARU**](https://telegramindex.org/view/bioskop_film_horor_indonesiaaa) (`@bioskop_film_horor_indonesiaaa`) | Channel | 333.9K | — | — | Disclaimer : All The Content in this Channel is Either forwarded From Other Channels Or Taken From the Internet… | [Stats](https://telegramindex.org/view/bioskop_film_horor_indonesiaaa) · [Telegram](https://t.me/bioskop_film_horor_indonesiaaa) |
+| [**FREELANCE TANPA MODAL**](https://telegramindex.org/view/tutorrnyadisiniyay) (`@tutorrnyadisiniyay`) | Channel | 333K | — | — | note : harus punya telegram dulu ya karna disana sudah lengkap tutorialnya, btw kalo ngga bisa gabung, klik titik… | [Stats](https://telegramindex.org/view/tutorrnyadisiniyay) · [Telegram](https://t.me/tutorrnyadisiniyay) |
+| [**RACUN BELANJA SHOPEE**](https://telegramindex.org/view/iniracunsyopi) (`@iniracunsyopi`) | Channel | 248K | — | — | Diskon Kode Voucher Promo Racun Shopee Bagi-Bagi Sopipey Setiap Hari support saluran dengan cara Aktifkan… | [Stats](https://telegramindex.org/view/iniracunsyopi) · [Telegram](https://t.me/iniracunsyopi) |
+| [**FILM BIOSKOP HOROR INDONESIA**](https://telegramindex.org/view/film_bioskop_horor_indonesia_fyp) (`@film_bioskop_horor_indonesia_fyp`) | Channel | 248K | — | — | Pemilik & admin channel disini, TIDAK PERNAH CHAT DULUAN Be aware guys | [Stats](https://telegramindex.org/view/film_bioskop_horor_indonesia_fyp) · [Telegram](https://t.me/film_bioskop_horor_indonesia_fyp) |
+| [**PEMERSATU #VIRAL**](https://telegramindex.org/view/pemersatu_bangsa_jry) (`@pemersatu_bangsa_jry`) | Channel | 218K | — | — | Disclaimer : All The Content in this Channel is Either forwarded From Other Channels Or Taken From the Internet… | [Stats](https://telegramindex.org/view/pemersatu_bangsa_jry) · [Telegram](https://t.me/pemersatu_bangsa_jry) |
+| [**Bittime - Official Crypto Exchange Group**](https://telegramindex.org/view/bittimexchange) (`@bittimexchange`) | Group | 25.2K | ✓ | 1 | Selamat datang di Grup Telegram resmi Bittime! Website: Download: Announcement Channel : ❌ Admin / tim Bittime… | [Stats](https://telegramindex.org/view/bittimexchange) · [Telegram](https://t.me/bittimexchange) |
+
+[← Back to Awesome Telegram Communities](../README.md) · [Trending in Indonesia](https://telegramindex.org/trending/indonesia)
