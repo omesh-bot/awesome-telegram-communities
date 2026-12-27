@@ -2,7 +2,7 @@
 
 Find Germany Telegram groups and German channels covering Berlin, Munich, tech, news, and expat communities. Languages: German.
 
-> **Last updated:** 2026-12-25 · [**Browse all Germany listings on Telegram Index →**](https://telegramindex.org/country/germany)
+> **Last updated:** 2026-12-27 · [**Browse all Germany listings on Telegram Index →**](https://telegramindex.org/country/germany)
 
 | Community | Type | Members | Verified | Citations | Description | Links |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -15,6 +15,6 @@ Find Germany Telegram groups and German channels covering Berlin, Munich, tech, 
 | [**VERBORGENE GESCHICHTE**](https://telegramindex.org/view/verborgene_geschichte) (`@verborgene_geschichte`) | Channel | 78.8K | — | 21 | Thomas Berger „Ich forsche seit Jahren – und eines ist klar: Geschichte ist mehr, als man uns erzählt.“ Abonniere… | [Stats](https://telegramindex.org/view/verborgene_geschichte) · [Telegram](https://t.me/verborgene_geschichte) |
 | [**Reiner Fuellmich / /**](https://telegramindex.org/view/reinerfuellmich) (`@reinerfuellmich`) | Channel | 88.7K | — | 17 | Deutscher Kanal von Dr. Reiner Füllmich V.i.S.d.P. Dr. Reiner Füllmich. Die Beiträge dienen als… | [Stats](https://telegramindex.org/view/reinerfuellmich) · [Telegram](https://t.me/reinerfuellmich) |
 | [**GlobalPatriots**](https://telegramindex.org/view/globalpatriots) (`@globalpatriots`) | Channel | 26.3K | — | 25 | Klartext statt politische Korrektheit. Treu zu Deutschland. Für eine Welt des Friedens, der Wahrheit und der… | [Stats](https://telegramindex.org/view/globalpatriots) · [Telegram](https://t.me/globalpatriots) |
-| [**Sirojiddin's blog**](https://telegramindex.org/view/rs_ielts) (`@rs_ielts`) | Channel | 113.1K | — | 2 | General Englishni yaxshilash uchun @Sirojiddin_PE ga yozing 25 y.o. ‍ CELTA certified teacher Master at Bonn… | [Stats](https://telegramindex.org/view/rs_ielts) · [Telegram](https://t.me/rs_ielts) |
+| [**Diplomateninterviews**](https://telegramindex.org/view/diplomateninterviews) (`@diplomateninterviews`) | Channel | 50.6K | — | 13 | Ein Diplomat klärt auf | [Stats](https://telegramindex.org/view/diplomateninterviews) · [Telegram](https://t.me/diplomateninterviews) |
 
 [← Back to Awesome Telegram Communities](../README.md) · [Trending in Germany](https://telegramindex.org/trending/germany)

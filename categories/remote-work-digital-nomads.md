@@ -2,7 +2,7 @@
 
 Remote job alerts, location-independent work tips, coworking hubs, and digital nomad groups.
 
-> **Last updated:** 2026-12-25 · [**Explore all Remote Work & Digital Nomads listings on Telegram Index →**](https://telegramindex.org/category/remote-work-digital-nomads)
+> **Last updated:** 2026-12-27 · [**Explore all Remote Work & Digital Nomads listings on Telegram Index →**](https://telegramindex.org/category/remote-work-digital-nomads)
 
 | Community | Type | Members | Verified | Citations | Description | Links |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -15,6 +15,6 @@ Remote job alerts, location-independent work tips, coworking hubs, and digital n
 | [**Mozo Community 3**](https://telegramindex.org/view/mozo_official) (`@mozo_official`) | Group | 90K | — | — | Welcome to Mozo Community!Community Chat: X Channel: @MozoAI_Bot | [Stats](https://telegramindex.org/view/mozo_official) · [Telegram](https://t.me/mozo_official) |
 | [**Fresher Jobs Openings**](https://telegramindex.org/view/freshopenings) (`@freshopenings`) | Channel | 68.1K | — | — | Fresheropenings.comWe Provides Regular updates on Freshers Jobs, Govt jobs, Off Campus Jobs, Walkin Jobs, IT… | [Stats](https://telegramindex.org/view/freshopenings) · [Telegram](https://t.me/freshopenings) |
 | [**JobSkull - MNC & Work From Home Job Updates**](https://telegramindex.org/view/jobskull) (`@jobskull`) | Channel | 49.6K | — | — | Join our Jobskull channel for MNC and Work From Home Job Updates. Apply here for these jobs | [Stats](https://telegramindex.org/view/jobskull) · [Telegram](https://t.me/jobskull) |
-| [**Engineers Jobs World**](https://telegramindex.org/view/engineersjobsworld) (`@engineersjobsworld`) | Channel | 44.1K | — | — | All type of jobs Notifications(I.e Technical. Non technical, Engineering, Govt Private,Work from Home,Part time… | [Stats](https://telegramindex.org/view/engineersjobsworld) · [Telegram](https://t.me/engineersjobsworld) |
+| [**₿usiness Tips Thoughts**](https://telegramindex.org/view/business_ideas_thoughts) (`@business_ideas_thoughts`) | Channel | 43.5K | — | — | We give you the best thoughts and business tips every single day. Stay with us and benefit alot. Admin: @danfluxg… | [Stats](https://telegramindex.org/view/business_ideas_thoughts) · [Telegram](https://t.me/business_ideas_thoughts) |
 
 [← Back to Awesome Telegram Communities](../README.md) · [Groups](https://telegramindex.org/category/remote-work-digital-nomads/groups) · [Channels](https://telegramindex.org/category/remote-work-digital-nomads/channels) · [Bots](https://telegramindex.org/category/remote-work-digital-nomads/bots)

@@ -2,13 +2,13 @@
 
 Academic papers, physics, biology, astronomy channels, and scientific research discussions.
 
-> **Last updated:** 2026-12-25 · [**Explore all Science & Research listings on Telegram Index →**](https://telegramindex.org/category/science-research)
+> **Last updated:** 2026-12-27 · [**Explore all Science & Research listings on Telegram Index →**](https://telegramindex.org/category/science-research)
 
 | Community | Type | Members | Verified | Citations | Description | Links |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: |
 | [**TON App Channel**](https://telegramindex.org/view/tonapp) (`@tonapp`) | Channel | 1M | — | 1 | Official website: Promo & collabs: @tonapp_promo | [Stats](https://telegramindex.org/view/tonapp) · [Telegram](https://t.me/tonapp) |
 | [**Physics Wallah - Alakh Pandey (Official) ✔**](https://telegramindex.org/view/physics_wallah_official_channel) (`@physics_wallah_official_channel`) | Channel | 633.8K | — | — | Welcome to the Official Channel of Physics Wallah. Visit us at: our App | [Stats](https://telegramindex.org/view/physics_wallah_official_channel) · [Telegram](https://t.me/physics_wallah_official_channel) |
-| [**The Kingdom of Paid books**](https://telegramindex.org/view/bookskiki) (`@bookskiki`) | Channel | 15.6K | — | 54 | Bookskiki : 1. Science Books 2. English Academy 3. Video courses 4. Other Books Donate paypal.me/alziyadi Any… | [Stats](https://telegramindex.org/view/bookskiki) · [Telegram](https://t.me/bookskiki) |
+| [**The Kingdom of Paid books**](https://telegramindex.org/view/bookskiki) (`@bookskiki`) | Channel | 15.5K | — | 54 | Bookskiki : 1. Science Books 2. English Academy 3. Video courses 4. Other Books Donate paypal.me/alziyadi Any… | [Stats](https://telegramindex.org/view/bookskiki) · [Telegram](https://t.me/bookskiki) |
 | [**Biochemistry Videos & Books**](https://telegramindex.org/view/biochemistry_videos) (`@biochemistry_videos`) | Channel | 62.8K | — | 26 | Contact admin @murtazakuchay for any Queries/promotion/copyright issue | [Stats](https://telegramindex.org/view/biochemistry_videos) · [Telegram](https://t.me/biochemistry_videos) |
 | [**Microbiology**](https://telegramindex.org/view/microbiology_vid) (`@microbiology_vid`) | Channel | 57.8K | — | 27 | Contact admin @murtazakuchay for any Queries/promotion/copyright issue | [Stats](https://telegramindex.org/view/microbiology_vid) · [Telegram](https://t.me/microbiology_vid) |
 | [**GYAN BINDU G.S ACADEMY PATNA 2**](https://telegramindex.org/view/gyanbindupatna6) (`@gyanbindupatna6`) | Channel | 312K | — | — | ➡️ For:- UPSC, BPSC, BIHAR DAROGA, SSC RAILWAY AND OTHER COMPETITIVE EXAM ️ G.K & CURRENT AFFAIRS By:- RAUSHAN… | [Stats](https://telegramindex.org/view/gyanbindupatna6) · [Telegram](https://t.me/gyanbindupatna6) |
